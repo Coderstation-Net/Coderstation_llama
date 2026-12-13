@@ -47,6 +47,8 @@ coderstation-llama/
   - Optional (GPU): `ggml-cuda.dll` (NVIDIA) and/or `ggml-vulkan.dll` (AMD / Intel / NVIDIA)
 - **GGUF Model** placed in `models/` (default: `Llama-3.2-3B-Instruct-Q4_K_M.gguf`)
 
+Download the Llama-3.2-3B-Instruct-Q4_K_M.gguf model from the link below and place the downloaded file inside the application's designated Model folder.
+Download Link: https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf
 ---
 
 ## Quick Start
