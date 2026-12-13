@@ -2,9 +2,9 @@
 
 <img width="1917" height="976" alt="image" src="https://github.com/user-attachments/assets/9c19ce61-da04-493c-9539-b9c4dbb66e6b" />
 
-Your intelligent, fully offline AI assistant for coding, problem-solving, and everyday productivity. Powered by a native PHP-based inference engine (PHP FFI + `llama.cpp`), **CODERSTATION** delivers fast, reliable, and context-aware responses directly on your local machine—with no cloud dependency, no internet connection required, and complete control over your data.
+Your intelligent, fully offline AI assistant for coding, problem-solving, and everyday productivity. Powered by a native PHP-based inference engine (PHP FFI + `llama.cpp`), **CODERSTATION** delivers fast, reliable, and context-aware responses directly on your local machine, with no cloud dependency, no internet connection required, and complete control over your data.
 
----
+---, 
 
 ## Features
 
