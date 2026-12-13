@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coderstation</title>
+  <link rel="icon" type="image/png" href="images/coderstation.png" />
+  <link rel="stylesheet" href="css/styles.css?v=7" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <button type="button" class="btn-icon mobile-only" id="menuBtn" aria-label="Toggle sidebar">☰</button>
+      <img src="images/coderstation.png" alt="Coderstation Logo" class="header-logo" />
+      <div class="header-title-group">
+        <span class="header-brand">CODERSTATION</span>
+        <span class="header-subtitle">Local LLM Inference</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="status-pill" id="liveStatus">Ready</span>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section-title">System Status</div>
+      <div class="status-card" id="statusCard">
+        <div class="status-row"><span>Engine</span><span id="stDaemon">Checking...</span></div>
+        <div class="status-row"><span>Model</span><span id="stModel">Checking...</span></div>
+        <div class="status-row"><span>ggml-cuda.dll</span><span id="stCuda">Checking...</span></div>
+        <div class="status-row"><span>ggml-vulkan.dll</span><span id="stVulkan">Checking...</span></div>
+      </div>
+
+      <div class="field">
+        <label>Compute Device</label>
+        <div class="device-toggle">
+          <button type="button" id="btnCpu">CPU</button>
+          <button type="button" id="btnGpu" class="active">GPU</button>
+        </div>
+        <div class="gpu-note" id="gpuNote">
+          No GPU backend DLL found. Place <code>ggml-cuda.dll</code> (NVIDIA) or <code>ggml-vulkan.dll</code> (AMD/Intel/NVIDIA) in <code>libraries/</code> to enable GPU offloading.
+        </div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button type="button" class="btn-secondary" id="unloadBtn">Unload Model (Free GPU/CPU)</button>
+        <button type="button" class="btn-secondary" id="clearBtn">Clear Conversation</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="messages" id="messages"></div>
+
+      <form class="composer" id="chatForm">
+        <textarea id="promptInput" rows="1" placeholder="Type your message... (Enter to send, Shift+Enter for newline)"></textarea>
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <span>Copyright &copy; 2023-2026 CODERSTATION. All Rights Reserved.</span>
+  </footer>
+
+  <script src="js/app.js?v=9"></script>
+</body>
+</html>
