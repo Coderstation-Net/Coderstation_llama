@@ -51,7 +51,7 @@ coderstation-llama/
 -    Download the `Llama-3.2-3B-Instruct-Q4_K_M.gguf` model from the link below and place the download file inside the application's designated Model folder.
   
       **Download Link:** https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf 
-                         https://www.mediafire.com/file/j1t9qmrhl1z01at/libraries.zip/file
+                         https://www.mediafire.com/file/icaxi0wz0ex7ned/libraries.tar/file
 ---
 
 ## Quick Start
